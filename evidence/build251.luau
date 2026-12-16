@@ -1,0 +1,42 @@
+--!strict
+-- Selected Studio counters for 2.5.1, 16 December 2026. See evidence/README.md.
+return {
+    game = {
+        { language = "tr", size = "1919x1079", pages = 76, labels = 2908, buttons = 310, errors = 0 },
+        { language = "en", size = "1919x1079", pages = 76, labels = 2906, buttons = 310, errors = 0 },
+        { language = "es", size = "1919x1079", pages = 76, labels = 2906, buttons = 310, errors = 0 },
+        { language = "pt", size = "1919x1079", pages = 76, labels = 2906, buttons = 310, errors = 0 },
+        { language = "fr", size = "1919x1079", pages = 76, labels = 2906, buttons = 310, errors = 0 },
+        { language = "de", size = "1919x1079", pages = 76, labels = 2908, buttons = 310, errors = 0 },
+        { language = "id", size = "1919x1079", pages = 76, labels = 2906, buttons = 310, errors = 0 },
+        { language = "tr", size = "374x666", pages = 76, labels = 2873, buttons = 310, errors = 0 },
+        { language = "en", size = "374x666", pages = 76, labels = 2871, buttons = 310, errors = 0 },
+        { language = "es", size = "374x666", pages = 76, labels = 2871, buttons = 310, errors = 0 },
+        { language = "pt", size = "374x666", pages = 76, labels = 2871, buttons = 310, errors = 0 },
+        { language = "fr", size = "374x666", pages = 76, labels = 2871, buttons = 310, errors = 0 },
+        { language = "de", size = "374x666", pages = 76, labels = 2873, buttons = 310, errors = 0 },
+        { language = "id", size = "374x666", pages = 76, labels = 2871, buttons = 310, errors = 0 },
+        { language = "tr", size = "705x338", pages = 76, labels = 2908, buttons = 310, errors = 0 },
+        { language = "en", size = "705x338", pages = 76, labels = 2906, buttons = 310, errors = 0 },
+        { language = "es", size = "705x338", pages = 76, labels = 2906, buttons = 310, errors = 0 },
+        { language = "pt", size = "705x338", pages = 76, labels = 2906, buttons = 310, errors = 0 },
+        { language = "fr", size = "705x338", pages = 76, labels = 2906, buttons = 310, errors = 0 },
+        { language = "de", size = "705x338", pages = 76, labels = 2908, buttons = 310, errors = 0 },
+        { language = "id", size = "705x338", pages = 76, labels = 2906, buttons = 310, errors = 0 },
+    },
+    shop = {
+        { size = "1919x1079", locales = 7, pages = 387, labels = 11330, buttons = 3386, errors = 0 },
+        { size = "705x338", locales = 7, pages = 387, labels = 11330, buttons = 3386, errors = 0 },
+        { size = "401x778", locales = 7, pages = 387, labels = 10993, buttons = 3386, errors = 0 },
+        { size = "374x666", locales = 7, pages = 387, labels = 10993, buttons = 3386, errors = 0 },
+        { size = "1375x1032", locales = 7, pages = 387, labels = 11330, buttons = 3386, errors = 0 },
+        { size = "634x623", locales = 7, pages = 387, labels = 10993, buttons = 3386, errors = 0 },
+    },
+    postMatch = { home = 21, finalPiece = 69, setCost = 444 },
+    wheel = { sectors = 8, transitions = 64, fullMotion = 32, reduced = 32, stale = 64 },
+    match = { bots = 10, sameWinner = true },
+    clients = {
+        { question = 4, pairs = 1, split = 1, final = 4, reveal = 10, standings = 9, boardUI = 9, matchedBoards = 9, ceremony = 1, results = 1 },
+        { question = 4, pairs = 1, split = 1, final = 4, reveal = 10, standings = 9, boardUI = 9, matchedBoards = 9, ceremony = 1, results = 1 },
+    },
+}
