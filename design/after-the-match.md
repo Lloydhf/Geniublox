@@ -29,12 +29,16 @@ Suppose you like the magician’s hat but you are still deciding on the rest of 
 
 The shop credits each piece you own at its list price. With one piece left, the individual item and the set button show the same balance.
 
-| Step in the Studio test | Stars spent now | Total spent | Left to complete the set |
-| --- | ---: | ---: | ---: |
-| Start | 0 | 0 | 444 |
-| Celebration | 190 | 190 | 254 |
-| Magician’s hat | 185 | 375 | 69 |
-| Rabbit ears frame | **69** | **444** | **0** |
+Here is the Studio test in stars. The last column shows how much it would cost to finish the set after each choice.
+
+| Choice | Price | To finish |
+| --- | ---: | ---: |
+| Start | 0 | 444 |
+| Celebration | 190 | 254 |
+| Hat | 185 | 69 |
+| Frame | **69** | **0** |
+
+The first two pieces cost **375 stars**. Adding the frame brings the total to **444**.
 
 ![The Turkish Rabbit Ears confirmation shows a price of 69 stars and a remaining wallet balance of 302.](images/frame-241.jpg)
 
@@ -46,14 +50,19 @@ A useful counterexample is buying the frame **first**. It costs 180 stars. If th
 
 An earlier version used the same “Sales closed” message for several situations. That left a player guessing whether to wait or leave. In 2.5.1 the space under the wheel explains the next action.
 
-| First turn | Later turn, if available | Account restriction |
-| :---: | :---: | :---: |
-| ![English first turn with Free and the usual price crossed out.](images/wheel-free-251.jpg) | ![Turkish spin button with a price beside the Robux symbol.](images/wheel-price-251.jpg) | ![A Turkish message replaces the disabled action. The prizes remain visible.](images/wheel-unavailable-251.jpg) |
-| The action says **Free**. | The button shows the price before confirmation. | The message says paid spins are unavailable for this account. |
+<a href="images/wheel-free-251.jpg"><img src="images/wheel-free-251.jpg" width="31.8%" alt="English first turn with Free and the usual price crossed out."></a>
+<a href="images/wheel-price-251.jpg"><img src="images/wheel-price-251.jpg" width="31.8%" alt="Turkish spin button with a price beside the Robux symbol."></a>
+<a href="images/wheel-unavailable-251.jpg"><img src="images/wheel-unavailable-251.jpg" width="31.8%" alt="A Turkish message replaces the action. The prizes remain visible."></a>
 
 *Build 2.5.1, simulated portrait layouts. The first screen is in English and the others are in Turkish. The balances are test values.*
 
-A temporary failure to check availability has a separate waiting message and a retry. The prizes remain visible when a paid turn is unavailable. The tests used simulated transactions. No Robux changed hands.
+Read the buttons from left to right.
+
+1. **First turn.** The word “Free” appears beside a crossed-out price.
+2. **Later turn.** If the option is available, the button shows the price before confirmation.
+3. **Account restriction.** The message explains why the action is unavailable. The player can still inspect the prizes.
+
+A temporary failure to check availability has a separate waiting message and a retry. The tests used simulated transactions. No Robux changed hands.
 
 ## What I would watch in a playtest
 
